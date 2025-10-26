@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: #141414;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+#link-profile-container {
+    width: 384px;
+    background-color: #1f1f1f;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 0.8rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    padding-bottom: 2rem;
+
+    .avatar-img {
+        img {
+            height: 88px;
+            width: 88px;
+            border-radius: 50%;
+            margin-top: 2rem;
+        }
+    }
+
+    .profile-bio {
+        text-align: center;
+
+        h1 {
+            color: #ffffff;
+            font-size: 24px;
+            font-weight: 700;
+            margin-top: 1.5rem;
+        }
+
+        h4 {
+            color: #c5f82a;
+            font-size: 14px;
+            font-weight: 600;
+            margin-top: 0.5rem;
+        }
+
+        p {
+            color: white;
+            font-size: 14px;
+            font-weight: 400;
+            margin-top: 1.5rem;
+        }
+    }
+
+    .profile-links-container {
+        margin-top: 1rem;
+
+        .links-menu {
+            li {
+                list-style-type: none;
+                text-align: center;
+                margin: 1rem 0;
+
+                a {
+                    background-color: #333333;
+                    text-decoration: none;
+                    color: #ffffff;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    width: 304px;
+                    height: 45px;
+                    border-radius: 8px;
+                    font-weight: 600;
+                    transition: all 0.2s ease-in;
+
+                    &:hover {
+                        background-color: #c5f82a;
+                        color: #141414;
+                        transform: scale(1.03);
+                        cursor: pointer;
+                    }
+                }
+            }
+        }
+    }
+
+    @media screen and (max-width: 500px) {
+        width: 90%;
+        height: auto;
+        padding: 2rem 0;
+
+        .links-menu li a {
+            width: 90%;
+        }
+    }
+}
